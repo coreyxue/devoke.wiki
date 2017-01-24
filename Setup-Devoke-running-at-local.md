@@ -1,26 +1,17 @@
-##Devoke development requirements:
+###Devoke development requirements:
 * Ruby version: ruby 2.0.0p648 (2015-12-16 revision 53162) [universal.x86_64-darwin15]
 * Rails version: Rails 4.2.3
 * Mysql Server version: 5.5.44
 
-下载安装Ruby
-https://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p648.tar.gz
-安装Rails
-gem install rails
 
-* System dependencies
+###Steps:
+1. Download and Install [Mysql](https://dev.mysql.com/downloads/mysql/). 
 
-* Configuration
+   The default mysql server credential used by devoke is
+username: root
+password:
+2. Download and Install [Ruby2](https://cache.ruby-lang.org/pub/ruby/2.0/ruby-2.0.0-p648.tar.gz)
 
-* 数据库创建
-devoke$ rake db:create
-seeds.rb 数据包含兑换商店的物品实例, 可自行选择导入
-devoke$ rake db:setup
+Install Rails
+`gem install rails --version=4.2.3`
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
